@@ -9,7 +9,7 @@ import streamlit as st
 import pickle
 
 # Load trained model
-with open('SVM_model_GROUP_6.pkl', 'rb') as file:
+with open('SVM_model_25RP20822.pkl', 'rb') as file:
     model = pickle.load(file)
 
 # App title
@@ -35,4 +35,5 @@ if st.button("Predict"):
 
 #cd C:\Users\U\Desktop\breastcancer
 #dir to list
+
 
